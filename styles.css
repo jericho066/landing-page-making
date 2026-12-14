@@ -714,7 +714,6 @@ ol {
   }
 }
 
-/*  Tablet portrait: navigation switches to the CSS-only drawer  */
 
 @media (max-width: 860px) {
   :root {
@@ -752,7 +751,6 @@ ol {
     color: var(--ua-deep-kelp);
     cursor: pointer;
     list-style: none;
-    /* Comfortable tap target. */
     min-height: 44px;
   }
 
@@ -781,7 +779,6 @@ ol {
     transition: transform var(--ua-transition), opacity var(--ua-transition);
   }
 
-  /* Open state: the two bars close into a cross. */
   .ua-nav-drawer[open] .ua-nav-toggle-bars span:first-child {
     transform: translateY(3px) rotate(45deg);
   }
@@ -790,7 +787,6 @@ ol {
     transform: translateY(-3px) rotate(-45deg);
   }
 
-  /* Full-width panel anchored to the bottom edge of the sticky header. */
   .ua-nav-panel {
     display: none;
     position: absolute;
@@ -831,7 +827,6 @@ ol {
     margin-top: 1.25rem;
   }
 
-  /* --- Hero stacks: text first, then the photograph --------------------- */
 
   .ua-hero {
     padding-block: 2.5rem 3.5rem;
@@ -850,7 +845,6 @@ ol {
     max-width: 32rem;
   }
 
-  /* --- About stacks ----------------------------------------------------- */
 
   .ua-about-grid {
     grid-template-columns: minmax(0, 1fr);
@@ -865,14 +859,11 @@ ol {
     max-width: 36rem;
   }
 
-  /* --- Contact: two columns, third item spans --------------------------- */
-
   .ua-contact-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 2rem;
   }
 
-  /* --- Footer: brand full width, then two columns ----------------------- */
 
   .ua-footer-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -883,8 +874,6 @@ ol {
     grid-column: 1 / -1;
   }
 }
-
-/* --- Phone --------------------------------------------------------------- */
 
 @media (max-width: 600px) {
   :root {
@@ -960,7 +949,6 @@ ol {
   }
 }
 
-/* --- Small phone (320px) ------------------------------------------------- */
 
 @media (max-width: 380px) {
   .ua-navbar-wordmark {
