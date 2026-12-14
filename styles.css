@@ -57,7 +57,6 @@
 html {
   -webkit-text-size-adjust: 100%;
   scroll-behavior: smooth;
-  /* Anchors land below the sticky header instead of underneath it. */
   scroll-padding-top: calc(var(--ua-header-h) + 1rem);
 }
 
@@ -72,7 +71,6 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
-  /* Guards against any single wide element forcing a horizontal scrollbar. */
   overflow-x: hidden;
 }
 
@@ -692,13 +690,8 @@ ol {
 }
 
 
-/* ==========================================================================
-   6. RESPONSIVE DESIGN
-   Breakpoints: 1024px (tablet landscape), 860px (tablet portrait),
-   600px (phone), 380px (small phone).
-   ========================================================================== */
 
-/* --- Tablet landscape ---------------------------------------------------- */
+/* Tablet landscape  */
 
 @media (max-width: 1024px) {
   :root {
@@ -721,7 +714,7 @@ ol {
   }
 }
 
-/* --- Tablet portrait: navigation switches to the CSS-only drawer --------- */
+/*  Tablet portrait: navigation switches to the CSS-only drawer  */
 
 @media (max-width: 860px) {
   :root {
@@ -763,7 +756,6 @@ ol {
     min-height: 44px;
   }
 
-  /* Remove the default disclosure triangle in every engine. */
   .ua-nav-toggle::-webkit-details-marker {
     display: none;
   }
@@ -989,13 +981,7 @@ ol {
 }
 
 
-/* ==========================================================================
-   7. HOVER AND FOCUS STATES
-   Kept together so interaction behaviour is easy to audit. Focus rings come
-   from base.css; these rules add the hover and open-state feedback.
-   ========================================================================== */
-
-/* --- Buttons ------------------------------------------------------------- */
+/* Buttons  */
 
 .ua-btn--primary:hover {
   background-color: #0F2A26;
@@ -1012,7 +998,7 @@ ol {
   transform: translateX(3px);
 }
 
-/* --- Navigation ---------------------------------------------------------- */
+/* Navigation */
 
 .ua-navbar-brand:hover .ua-navbar-wordmark {
   color: var(--ua-sea-glass);
@@ -1026,7 +1012,7 @@ ol {
   transform: scaleX(1);
 }
 
-/* --- Footer links -------------------------------------------------------- */
+/* Footer links */
 
 .ua-footer-link:hover {
   color: var(--ua-salt-limestone);
@@ -1036,14 +1022,14 @@ ol {
   text-underline-offset: 0.25em;
 }
 
-/* --- Keyboard focus on the drawer toggle --------------------------------- */
+/* Keyboard focus on the drawer toggle */
 
 .ua-nav-toggle:focus-visible {
   outline: 2px solid var(--ua-deep-kelp);
   outline-offset: 4px;
 }
 
-/* --- Touch devices: no sticky hover states ------------------------------- */
+/* Touch devices: no sticky hover states */
 
 @media (hover: none) {
   .ua-navbar-brand:hover .ua-navbar-wordmark {
